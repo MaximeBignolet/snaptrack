@@ -1,0 +1,93 @@
+# Nuxt Starter Template ⚡
+
+A modern and minimal Nuxt 4 starter built with **TypeScript**, **TailwindCSS**, and **Vite**.  
+Ideal base for scalable front-end projects, prototypes, or commercial apps.
+
+---
+
+## 🚀 Tech Stack
+
+- [Nuxt 4](https://nuxt.com/) – Hybrid rendering & file-based routing  
+- [TypeScript](https://www.typescriptlang.org/) – Type safety  
+- [TailwindCSS](https://tailwindcss.com/) – Utility-first styling  
+- [Vite](https://vitejs.dev/) – Fast bundling & HMR  
+- [ESLint + Prettier](https://eslint.org/) – Code quality and formatting
+
+---
+
+## 🛠️ Setup
+
+### Install dependencies
+```bash
+pnpm install
+```
+
+Start development server
+
+```bash
+pnpm dev
+```
+Server runs on http://localhost:3000
+Build for production
+
+```bash
+pnpm build
+```
+Preview build
+```bash
+pnpm preview
+```
+📁 Project structure
+
+```bash
+nuxt-starter-template/
+├─ composables/        # Reusable logic
+├─ components/         # UI components
+├─ layouts/            # App layouts
+├─ pages/              # File-based routing
+├─ assets/             # Global styles, images
+
+```
+🧩 Features
+
+    Pre-configured ESLint + Prettier
+
+    Alias @ for clean imports
+
+    Responsive design ready
+
+    Type-safe API utilities
+
+    Example components and composables
+
+    Ready for deployment (Vercel, Netlify…)
+
+
+🧱 Coming soon (optional premium version)
+
+    Auth & user session flow
+
+    Dashboard layout
+
+    UI components library (Tailwind UI + custom)
+
+    Dark mode toggle
+
+    SEO + meta module
+
+    CMS integration (optional)
+
+
+📄 License
+
+MIT — free to use, modify, and distribute.
+If you use this template commercially, a link back is appreciated.
+
+👨‍💻 Author
+
+Maxime Bignolet
+Frontend Developer – France
+
+![Nuxt](https://img.shields.io/badge/Nuxt-4-00DC82)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0-38B2AC)
